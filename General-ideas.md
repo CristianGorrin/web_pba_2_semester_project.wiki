@@ -1,5 +1,3 @@
-# General ideas
-
 Thoughts on how to design the app.
 
 ## Check-in
@@ -97,3 +95,37 @@ Thoughts on how to design the app.
     </td>
   </tr>
 </table>
+
+## Values
+class-uuid		/^[0-9A-F]{8}-[0-9A-F]{4}-4[0-9A-F]{3}-[89AB][0-9A-F]{3}-[0-9A-F]{12}$/i
+class-datetime		Y-m-d H:i
+server-secret		[\w\d]{256}
+server-secret-hash	sha1(class-uuid:class-datetime:server-secret)
+app-secret		[\w\d]{256}
+app-secret-hash		sha1(class-uuid:class-datetime:student-uuid:latitude:longitude:app-secret)
+qr-code			class-uuid:class-datetime:server-secret-hash
+
+QR code:
+- Class UUID
+- Hashed server secret
+- Class date
+
+Hashed server secret:
+- Class UUID
+- Class date
+- Server secret
+
+Hashed app secret:
+- Class UUID
+- Class date
+- App secret
+
+App to server:
+- Student device UUID
+- Class UUID
+- Class date
+- Hashed server secret
+- Hashed app secret
+- Latitude
+- Longitude
+- Image
