@@ -97,30 +97,89 @@ Thoughts on how to design the app.
 </table>
 
 ## Values
-class-uuid		/^[0-9A-F]{8}-[0-9A-F]{4}-4[0-9A-F]{3}-[89AB][0-9A-F]{3}-[0-9A-F]{12}$/i
-class-datetime		Y-m-d H:i
-server-secret		[\w\d]{256}
-server-secret-hash	sha1(class-uuid:class-datetime:server-secret)
-app-secret		[\w\d]{256}
-app-secret-hash		sha1(class-uuid:class-datetime:student-uuid:latitude:longitude:app-secret)
-qr-code			class-uuid:class-datetime:server-secret-hash
+<table>
+  <tr>
+    <td>
+      Value
+    </td>
+    <td>
+      Definition / format
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Class UUID
+    </td>
+    <td>
+      /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Class Datetime
+    </td>
+    <td>
+      Y-m-d H:i
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Server Secret
+    </td>
+    <td>
+      /^[a-zA-Z0-9]{256}$/i
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Server Secret (SHA-1 hash)
+    </td>
+    <td>
+      sha1(class-uuid:class-datetime:server-secret) /^[0-9a-f]{40}$/i
+    </td>
+  </tr>
+  <tr>
+    <td>
+      App Secret
+    </td>
+    <td>
+      /^[a-zA-Z0-9]{256}$/i
+    </td>
+  </tr>
+  <tr>
+    <td>
+      App Secret (SHA-1 hash)
+    </td>
+    <td>
+      sha1(class-uuid:class-datetime:student-uuid:latitude:longitude:app-secret) /^[0-9a-f]{40}$/i
+    </td>
+  </tr>
+  <tr>
+    <td>
+      QR Code
+    </td>
+    <td>
+      class-uuid:class-datetime:server-secret-hash
+    </td>
+  </tr>
+</table>
 
-QR code:
+### QR code
 - Class UUID
 - Hashed server secret
 - Class date
 
-Hashed server secret:
+### Hashed server secret
 - Class UUID
 - Class date
 - Server secret
 
-Hashed app secret:
+### Hashed app secret
 - Class UUID
 - Class date
 - App secret
 
-App to server:
+### App to server
 - Student device UUID
 - Class UUID
 - Class date
