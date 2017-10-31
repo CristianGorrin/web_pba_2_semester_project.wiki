@@ -164,10 +164,18 @@ Thoughts on how to design the app.
   </tr>
   <tr>
     <td>
-      Coordinates
+      Coordinates: Longitude
     </td>
     <td>
-      /^1?[0-9]{1,2}\.[0-9]{1,6}$/
+      ^\-?(((180)|1[0-7][0-9])|[0-9]{1,2})(\.[0-9]{1,6})?$
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Coordinates: Latitude
+    </td>
+    <td>
+      ^\-?(90|[1-8]?[0-9])(\.[0-9]{1,6})?$
     </td>
   </tr>
 </table>
