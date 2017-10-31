@@ -162,6 +162,14 @@ Thoughts on how to design the app.
       class-uuid:class-datetime:server-secret-hash
     </td>
   </tr>
+  <tr>
+    <td>
+      Coordinates
+    </td>
+    <td>
+      /^1?[0-9]{1,2}\.[0-9]{1,6}$/
+    </td>
+  </tr>
 </table>
 
 ### QR code
