@@ -4,3 +4,4 @@
 * [Measuring accuracy of latitude and longitude?](https://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-longitude)
 * [What is the maximum length of latitude and longitude?](https://stackoverflow.com/questions/15965166/what-is-the-maximum-length-of-latitude-and-longitude)
 * [Xamarin.Android Tutorials](https://github.com/CristianGorrin/web_pba_2_semester_project/wiki/Links-to-reference/_edit)
+* [IDC: Smartphone OS market share worldwide](https://www.idc.com/promo/smartphone-market-share/os)
