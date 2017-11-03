@@ -79,6 +79,25 @@ Thoughts on how to design the app.
   </tr>
   <tr>
     <td>
+      Geolocation
+    </td>
+    <td>
+      <ul>
+        <li>
+          Can be automatic
+        </li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li>
+          Can easily be spoofed
+        </li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
       NFC chips
     </td>
     <td>
