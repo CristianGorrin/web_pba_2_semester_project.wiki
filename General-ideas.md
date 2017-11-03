@@ -83,13 +83,21 @@ Thoughts on how to design the app.
     </td>
     <td>
       <ul>
-        <li></li>
+        <li>
+          Requires physical presence
+        </li>
+        <li>
+          Student can use door chip
+        </li>
       </ul>
     </td>
     <td>
       <ul>
         <li>
           Can not be utilized on iOS devices
+        </li>
+        <li>
+          Teacher must have access to Android device
         </li>
       </ul>
     </td>
