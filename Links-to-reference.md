@@ -6,3 +6,4 @@
 * [Xamarin.Android Tutorials](https://github.com/CristianGorrin/web_pba_2_semester_project/wiki/Links-to-reference/_edit)
 * [IDC: Smartphone OS market share worldwide](https://www.idc.com/promo/smartphone-market-share/os)
 * [Database ACID](https://en.wikipedia.org/wiki/ACID)
+* [AltoRouter](https://github.com/dannyvankooten/AltoRouter)
